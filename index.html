@@ -1,0 +1,779 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dhruv Kumar - Full Stack Web Developer</title>
+    <meta name="description" content="Full Stack Developer specializing in modern web technologies and 3D experiences">
+    
+    <!-- Preload critical resources -->
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;600&display=swap" as="style">
+    <link rel="preload" href="styles.css" as="style">
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>">
+</head>
+<body>
+    <!-- Simple Background Elements (Performance Optimized) -->
+    <div class="simple-background">
+        <!-- Static decorative elements only -->
+        <div class="bg-gradient-1"></div>
+        <div class="bg-gradient-2"></div>
+        <div class="bg-gradient-3"></div>
+    </div>
+
+    <!-- Modern Loading Screen -->
+    <div id="loading-screen" class="loading-screen">
+        <div class="loading-content">
+            <div class="loading-logo">
+                <div class="logo-icon">DK</div>
+                <h1 class="logo-text">Dhruv Kumar</h1>
+                <p class="logo-subtitle">Full Stack Developer</p>
+            </div>
+            <div class="loading-progress">
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progress-fill"></div>
+                </div>
+                <div class="progress-text">
+                    <span id="progress-percent">0</span>%
+                </div>
+            </div>
+            <div class="loading-animation">
+                <div class="cubic-loader">
+                    <div class="cube-container">
+                        <div class="cube">
+                            <div class="face front"></div>
+                            <div class="face back"></div>
+                            <div class="face right"></div>
+                            <div class="face left"></div>
+                            <div class="face top"></div>
+                            <div class="face bottom"></div>
+                        </div>
+                        <div class="cube cube-2">
+                            <div class="face front"></div>
+                            <div class="face back"></div>
+                            <div class="face right"></div>
+                            <div class="face left"></div>
+                            <div class="face top"></div>
+                            <div class="face bottom"></div>
+                        </div>
+                        <div class="cube cube-3">
+                            <div class="face front"></div>
+                            <div class="face back"></div>
+                            <div class="face right"></div>
+                            <div class="face left"></div>
+                            <div class="face top"></div>
+                            <div class="face bottom"></div>
+                        </div>
+                    </div>
+                    <div class="loading-text">Loading...</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 3D Background Elements -->
+    <div class="background-elements">
+        <div class="floating-shape shape-1"></div>
+        <div class="floating-shape shape-2"></div>
+        <div class="floating-shape shape-3"></div>
+        <div class="floating-shape shape-4"></div>
+        <div class="floating-shape shape-5"></div>
+    </div>
+
+    <!-- Performance Indicator (144fps) -->
+    <div class="performance-indicator" id="performance-indicator">
+        <div class="fps-counter">
+            <span class="fps-label">FPS:</span>
+            <span class="fps-value" id="fps-value">144</span>
+        </div>
+        <div class="performance-bar">
+            <div class="performance-fill" id="performance-fill"></div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="#home" class="logo-link">
+                    <div class="logo-3d">
+                        <span class="logo-text">DHRUV KUMAR</span>
+                        <span class="logo-subtitle">Developer</span>
+                    </div>
+                </a>
+            </div>
+            
+            <div class="nav-menu" id="nav-menu">
+                <div class="nav-link-container">
+                    <a href="#home" class="nav-link active" data-section="home">
+                        <span class="nav-text">Home</span>
+                        <div class="nav-indicator"></div>
+                    </a>
+                </div>
+                <div class="nav-link-container">
+                    <a href="#about" class="nav-link" data-section="about">
+                        <span class="nav-text">About</span>
+                        <div class="nav-indicator"></div>
+                    </a>
+                </div>
+                <div class="nav-link-container">
+                    <a href="#skills" class="nav-link" data-section="skills">
+                        <span class="nav-text">Skills</span>
+                        <div class="nav-indicator"></div>
+                    </a>
+                </div>
+                <div class="nav-link-container">
+                    <a href="#projects" class="nav-link" data-section="projects">
+                        <span class="nav-text">Projects</span>
+                        <div class="nav-indicator"></div>
+                    </a>
+                </div>
+                <div class="nav-link-container">
+                    <a href="#contact" class="nav-link" data-section="contact">
+                        <span class="nav-text">Contact</span>
+                        <div class="nav-indicator"></div>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="nav-toggle" id="nav-toggle">
+                <div class="hamburger-3d">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section id="home" class="hero section">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <div class="hero-badge">
+                            <span class="badge-text">Available for work</span>
+                            <div class="badge-dot"></div>
+                        </div>
+                        
+                        <h1 class="hero-title">
+                            <span class="title-line">Hello, I'm</span>
+                            <span class="title-line highlight">Dhruv Kumar</span>
+                            <span class="title-line">Full Stack WebDev</span>
+                        </h1>
+                        
+                        <p class="hero-description">
+                            I build next-generation web experiences that merge technology, 3D storytelling, and creative design — pushing the limits with React, Next.js, and Three.js.
+                        </p>
+                        
+                        <div class="hero-actions">
+                            <a href="#projects" class="btn btn-primary">
+                                <span>View My Work</span>
+                                <svg class="btn-icon" viewBox="0 0 24 24" fill="none">
+                                    <path d="M7 17L17 7M17 7H7M17 7V17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </a>
+                            <a href="#contact" class="btn btn-secondary">
+                                <span>Get In Touch</span>
+                                <svg class="btn-icon" viewBox="0 0 24 24" fill="none">
+                                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke="currentColor" stroke-width="2"/>
+                                    <polyline points="22,6 12,13 2,6" stroke="currentColor" stroke-width="2"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="hero-visual">
+                        <!-- Interactive Avatar -->
+                        <div class="interactive-avatar">
+                            <div class="avatar-container">
+                                <div class="avatar-face">
+                                    <div class="avatar-eyes">
+                                        <div class="eye left-eye">
+                                            <div class="eyeball"></div>
+                                        </div>
+                                        <div class="eye right-eye">
+                                            <div class="eyeball"></div>
+                                        </div>
+                                    </div>
+                                    <div class="avatar-mouth">
+                                        <div class="mouth-shape"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="avatar-speech">
+                                <div class="speech-bubble">
+                                    <span class="speech-text">Hi! I'm Dhruv</span>
+                                    <div class="speech-tail"></div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="hero-image-container">
+                            <div class="hero-image">
+                                <img src="https://ui-avatars.com/api/?name=Dhruv+K&size=400&background=00d4ff&color=ffffff&bold=true&format=png" alt="Dhruv Kumar" class="profile-image">
+                                <div class="image-glow"></div>
+                            </div>
+                            <div class="floating-elements">
+                                <div class="floating-icon icon-1">⚡</div>
+                                <div class="floating-icon icon-2">🚀</div>
+                                <div class="floating-icon icon-3">💻</div>
+                                <div class="floating-icon icon-4">🎨</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">About Me</h2>
+                    <p class="section-subtitle">Passionate developer crafting digital experiences</p>
+                </div>
+                
+                <div class="about-content">
+                    <div class="about-text">
+                        <div class="about-card">
+                            <h3>My Story</h3>
+                            <p>
+                                I'm a passionate Full Stack Developer with expertise in modern web technologies. 
+                                I love creating interactive and engaging user experiences that make a difference.
+                            </p>
+                            <p>
+                                With 1+ years of experience in frontend and backend development, I bring ideas to life 
+                                through clean code and innovative solutions. I specialize in React, Next.js, Three.js, 
+                                and creating immersive 3D web experiences.
+                            </p>
+                        </div>
+                        
+                        <div class="experience-timeline">
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-content">
+                                    <h4>Full Stack Developer</h4>
+                                    <p class="timeline-company">Freelance</p>
+                                    <p class="timeline-date">2023 - Present</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-content">
+                                    <h4>Web Development</h4>
+                                    <p class="timeline-company">Self-Taught</p>
+                                    <p class="timeline-date">2022 - 2023</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-stats">
+                        <div class="stats-grid">
+                            <div class="stat-card">
+                                <div class="stat-number">1+</div>
+                                <div class="stat-label">Years Experience</div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-number">10+</div>
+                                <div class="stat-label">Projects Completed</div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-number">100%</div>
+                                <div class="stat-label">Client Satisfaction</div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-number">24/7</div>
+                                <div class="stat-label">Available</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Skills & Technologies</h2>
+                    <p class="section-subtitle">Technologies I work with</p>
+                </div>
+                
+                <div class="skills-content">
+                    <div class="skills-categories">
+                        <div class="skill-category">
+                            <h3>Frontend</h3>
+                            <div class="skill-items">
+                                <div class="skill-item" data-skill="react" data-level="95">
+                                    <div class="skill-icon">⚛️</div>
+                                    <span class="skill-name">React.js</span>
+                                    <div class="skill-level-3d">
+                                        <div class="level-bar-3d">
+                                            <div class="level-fill-3d" data-width="95%"></div>
+                                        </div>
+                                        <span class="level-percentage">95%</span>
+                                    </div>
+                                </div>
+                                <div class="skill-item" data-skill="nextjs" data-level="90">
+                                    <div class="skill-icon">▲</div>
+                                    <span class="skill-name">Next.js</span>
+                                    <div class="skill-level-3d">
+                                        <div class="level-bar-3d">
+                                            <div class="level-fill-3d" data-width="90%"></div>
+                                        </div>
+                                        <span class="level-percentage">90%</span>
+                                    </div>
+                                </div>
+                                <div class="skill-item" data-skill="tailwind" data-level="92">
+                                    <div class="skill-icon">🎨</div>
+                                    <span class="skill-name">Tailwind CSS</span>
+                                    <div class="skill-level-3d">
+                                        <div class="level-bar-3d">
+                                            <div class="level-fill-3d" data-width="92%"></div>
+                                        </div>
+                                        <span class="level-percentage">92%</span>
+                                    </div>
+                                </div>
+                                <div class="skill-item" data-skill="framer" data-level="88">
+                                    <div class="skill-icon">✨</div>
+                                    <span class="skill-name">Framer Motion</span>
+                                    <div class="skill-level-3d">
+                                        <div class="level-bar-3d">
+                                            <div class="level-fill-3d" data-width="88%"></div>
+                                        </div>
+                                        <span class="level-percentage">88%</span>
+                                    </div>
+                                </div>
+                                <div class="skill-item" data-skill="shadcn" data-level="85">
+                                    <div class="skill-icon">🧩</div>
+                                    <span class="skill-name">shadcn/ui</span>
+                                    <div class="skill-level-3d">
+                                        <div class="level-bar-3d">
+                                            <div class="level-fill-3d" data-width="85%"></div>
+                                        </div>
+                                        <span class="level-percentage">85%</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-category">
+                            <h3>Backend & Database</h3>
+                            <div class="skill-items">
+                                <div class="skill-item" data-skill="nodejs" data-level="90">
+                                    <div class="skill-icon">🟢</div>
+                                    <span class="skill-name">Node.js</span>
+                                    <div class="skill-level-3d">
+                                        <div class="level-bar-3d">
+                                            <div class="level-fill-3d" data-width="90%"></div>
+                                        </div>
+                                        <span class="level-percentage">90%</span>
+                                    </div>
+                                </div>
+                                <div class="skill-item" data-skill="supabase" data-level="88">
+                                    <div class="skill-icon">⚡</div>
+                                    <span class="skill-name">Supabase</span>
+                                    <div class="skill-level-3d">
+                                        <div class="level-bar-3d">
+                                            <div class="level-fill-3d" data-width="88%"></div>
+                                        </div>
+                                        <span class="level-percentage">88%</span>
+                                    </div>
+                                </div>
+                                <div class="skill-item" data-skill="nextauth" data-level="85">
+                                    <div class="skill-icon">🔐</div>
+                                    <span class="skill-name">NextAuth.js</span>
+                                    <div class="skill-level-3d">
+                                        <div class="level-bar-3d">
+                                            <div class="level-fill-3d" data-width="85%"></div>
+                                        </div>
+                                        <span class="level-percentage">85%</span>
+                                    </div>
+                                </div>
+                                <div class="skill-item" data-skill="postgresql" data-level="92">
+                                    <div class="skill-icon">🐘</div>
+                                    <span class="skill-name">PostgreSQL</span>
+                                    <div class="skill-level-3d">
+                                        <div class="level-bar-3d">
+                                            <div class="level-fill-3d" data-width="92%"></div>
+                                        </div>
+                                        <span class="level-percentage">92%</span>
+                                    </div>
+                                </div>
+                                <div class="skill-item" data-skill="mongodb" data-level="60">
+                                    <div class="skill-icon">🍃</div>
+                                    <span class="skill-name">MongoDB</span>
+                                    <div class="skill-level-3d">
+                                        <div class="level-bar-3d">
+                                            <div class="level-fill-3d" data-width="60%"></div>
+                                        </div>
+                                        <span class="level-percentage">60%</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-category">
+                            <h3>3D & Specialized</h3>
+                            <div class="skill-items">
+                                <div class="skill-item" data-skill="threejs" data-level="88">
+                                    <div class="skill-icon">🎮</div>
+                                    <span class="skill-name">Three.js</span>
+                                    <div class="skill-level-3d">
+                                        <div class="level-bar-3d">
+                                            <div class="level-fill-3d" data-width="88%"></div>
+                                        </div>
+                                        <span class="level-percentage">88%</span>
+                                    </div>
+                                </div>
+                                <div class="skill-item" data-skill="javascript" data-level="95">
+                                    <div class="skill-icon">⚡</div>
+                                    <span class="skill-name">JavaScript</span>
+                                    <div class="skill-level-3d">
+                                        <div class="level-bar-3d">
+                                            <div class="level-fill-3d" data-width="95%"></div>
+                                        </div>
+                                        <span class="level-percentage">95%</span>
+                                    </div>
+                                </div>
+                                <div class="skill-item" data-skill="python" data-level="50">
+                                    <div class="skill-icon">🐍</div>
+                                    <span class="skill-name">Python</span>
+                                    <div class="skill-level-3d">
+                                        <div class="level-bar-3d">
+                                            <div class="level-fill-3d" data-width="50%"></div>
+                                        </div>
+                                        <span class="level-percentage">50%</span>
+                                    </div>
+                                </div>
+                                <div class="skill-item" data-skill="ai" data-level="75">
+                                    <div class="skill-icon">🤖</div>
+                                    <span class="skill-name">Generative AI</span>
+                                    <div class="skill-level-3d">
+                                        <div class="level-bar-3d">
+                                            <div class="level-fill-3d" data-width="75%"></div>
+                                        </div>
+                                        <span class="level-percentage">75%</span>
+                                    </div>
+                                </div>
+                                <div class="skill-item" data-skill="integration" data-level="70">
+                                    <div class="skill-icon">⚙️</div>
+                                    <span class="skill-name">Web Integration</span>
+                                    <div class="skill-level-3d">
+                                        <div class="level-bar-3d">
+                                            <div class="level-fill-3d" data-width="70%"></div>
+                                        </div>
+                                        <span class="level-percentage">70%</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Featured Projects</h2>
+                    <p class="section-subtitle">Some of my recent work</p>
+                </div>
+                
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <div class="project-placeholder">
+                                <span class="project-icon">🏢</span>
+                            </div>
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="https://theangrej.in" target="_blank" class="project-link">
+                                        <svg viewBox="0 0 24 24" fill="none">
+                                            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" stroke="currentColor" stroke-width="2"/>
+                                            <polyline points="15,3 21,3 21,9" stroke="currentColor" stroke-width="2"/>
+                                            <line x1="10" y1="14" x2="21" y2="3" stroke="currentColor" stroke-width="2"/>
+                                        </svg>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">The Angrej</h3>
+                            <p class="project-description">
+                                A modern business website showcasing services and portfolio. Built with responsive design, smooth animations, and optimized performance.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-tag">HTML</span>
+                                <span class="tech-tag">CSS</span>
+                                <span class="tech-tag">Three.js</span>
+                                <span class="tech-tag">JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card">
+                        <div class="project-image">
+                            <div class="project-placeholder">
+                                <span class="project-icon">🛒</span>
+                            </div>
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="https://rajasthanmeatshop.in" target="_blank" class="project-link">
+                                        <svg viewBox="0 0 24 24" fill="none">
+                                            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" stroke="currentColor" stroke-width="2"/>
+                                            <polyline points="15,3 21,3 21,9" stroke="currentColor" stroke-width="2"/>
+                                            <line x1="10" y1="14" x2="21" y2="3" stroke="currentColor" stroke-width="2"/>
+                                        </svg>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Rajasthan Meat Shop</h3>
+                            <p class="project-description">
+                                E-commerce website for meat shop with product catalog, online ordering system, and customer management. Features modern UI/UX with seamless shopping experience.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-tag">React</span>
+                                <span class="tech-tag">Next.js</span>
+                                <span class="tech-tag">Supabase</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card">
+                        <div class="project-image">
+                            <div class="project-placeholder">
+                                <span class="project-icon">🎮</span>
+                            </div>
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="#" class="project-link">
+                                        <svg viewBox="0 0 24 24" fill="none">
+                                            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" stroke="currentColor" stroke-width="2"/>
+                                            <polyline points="15,3 21,3 21,9" stroke="currentColor" stroke-width="2"/>
+                                            <line x1="10" y1="14" x2="21" y2="3" stroke="currentColor" stroke-width="2"/>
+                                        </svg>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">3D Interactive Portfolio</h3>
+                            <p class="project-description">
+                                Immersive 3D portfolio built with Three.js featuring interactive 3D models, particle systems, smooth animations, and modern dark theme with glassmorphism effects.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-tag">Three.js</span>
+                                <span class="tech-tag">WebGL</span>
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">CSS3</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Let's Work Together</h2>
+                    <p class="section-subtitle">Ready to bring your ideas to life?</p>
+                </div>
+                
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <div class="contact-card-3d">
+                            <div class="contact-card-inner">
+                                <div class="contact-icon-3d">
+                                    <div class="icon-bg"></div>
+                                    <svg viewBox="0 0 24 24" fill="none">
+                                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke="currentColor" stroke-width="2"/>
+                                        <polyline points="22,6 12,13 2,6" stroke="currentColor" stroke-width="2"/>
+                                    </svg>
+                                </div>
+                                <div class="contact-details-3d">
+                                    <h3>Email</h3>
+                                    <p>chanwariyadhruv2306@gmail.com</p>
+                                </div>
+                                <div class="contact-glow"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-card-3d">
+                            <div class="contact-card-inner">
+                                <div class="contact-icon-3d">
+                                    <div class="icon-bg"></div>
+                                    <svg viewBox="0 0 24 24" fill="none">
+                                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" stroke="currentColor" stroke-width="2"/>
+                                    </svg>
+                                </div>
+                                <div class="contact-details-3d">
+                                    <h3>Phone</h3>
+                                    <p>+91 7424971431</p>
+                                </div>
+                                <div class="contact-glow"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-card-3d">
+                            <div class="contact-card-inner">
+                                <div class="contact-icon-3d">
+                                    <div class="icon-bg"></div>
+                                    <svg viewBox="0 0 24 24" fill="none">
+                                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" stroke="currentColor" stroke-width="2"/>
+                                        <circle cx="12" cy="10" r="3" stroke="currentColor" stroke-width="2"/>
+                                    </svg>
+                                </div>
+                                <div class="contact-details-3d">
+                                    <h3>Location</h3>
+                                    <p>India</p>
+                                </div>
+                                <div class="contact-glow"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-card-3d">
+                            <div class="contact-card-inner">
+                                <div class="contact-icon-3d">
+                                    <div class="icon-bg"></div>
+                                    <svg viewBox="0 0 24 24" fill="none">
+                                        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" stroke="currentColor" stroke-width="2"/>
+                                        <rect x="2" y="9" width="4" height="12" stroke="currentColor" stroke-width="2"/>
+                                        <circle cx="4" cy="4" r="2" stroke="currentColor" stroke-width="2"/>
+                                    </svg>
+                                </div>
+                                <div class="contact-details-3d">
+                                    <h3>LinkedIn</h3>
+                                    <p><a href="https://linkedin.com/in/dhruv-kumar-35b50b273" target="_blank" class="contact-link">linkedin.com/in/dhruv-kumar-35b50b273</a></p>
+                                </div>
+                                <div class="contact-glow"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-card-3d">
+                            <div class="contact-card-inner">
+                                <div class="contact-icon-3d">
+                                    <div class="icon-bg"></div>
+                                    <svg viewBox="0 0 24 24" fill="none">
+                                        <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" stroke="currentColor" stroke-width="2"/>
+                                    </svg>
+                                </div>
+                                <div class="contact-details-3d">
+                                    <h3>GitHub</h3>
+                                    <p><a href="https://github.com/Workk001" target="_blank" class="contact-link">github.com/Workk001</a></p>
+                                </div>
+                                <div class="contact-glow"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-card-3d">
+                            <div class="contact-card-inner">
+                                <div class="contact-icon-3d">
+                                    <div class="icon-bg"></div>
+                                    <svg viewBox="0 0 24 24" fill="none">
+                                        <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z" stroke="currentColor" stroke-width="2"/>
+                                    </svg>
+                                </div>
+                                <div class="contact-details-3d">
+                                    <h3>Twitter</h3>
+                                    <p><a href="https://x.com/dhruvchanwariy2" target="_blank" class="contact-link">@dhruvchanwariy2</a></p>
+                                </div>
+                                <div class="contact-glow"></div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-form-container-3d">
+                        <div class="form-wrapper-3d">
+                            <form class="contact-form-3d" id="contact-form">
+                                <div class="form-group-3d">
+                                    <input type="text" id="name" name="name" required>
+                                    <label for="name">Your Name</label>
+                                    <div class="form-glow"></div>
+                                </div>
+                                
+                                <div class="form-group-3d">
+                                    <input type="email" id="email" name="email" required>
+                                    <label for="email">Email Address</label>
+                                    <div class="form-glow"></div>
+                                </div>
+                                
+                                <div class="form-group-3d">
+                                    <input type="text" id="subject" name="subject" required>
+                                    <label for="subject">Subject</label>
+                                    <div class="form-glow"></div>
+                                </div>
+                                
+                                <div class="form-group-3d">
+                                    <textarea id="message" name="message" rows="5" required></textarea>
+                                    <label for="message">Your Message</label>
+                                    <div class="form-glow"></div>
+                                </div>
+                                
+                                <button type="submit" class="btn-3d btn-primary-3d">
+                                    <span class="btn-text">Send via WhatsApp</span>
+                                    <div class="btn-icon-3d">
+                                        <svg viewBox="0 0 24 24" fill="none">
+                                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488" stroke="currentColor" stroke-width="2"/>
+                                        </svg>
+                                    </div>
+                                    <div class="btn-glow"></div>
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-text">
+                    <p>&copy; 2024 Dhruv Kumar. All rights reserved.</p>
+                </div>
+                <div class="footer-social">
+                    <a href="https://github.com/Workk001" target="_blank" class="social-link" title="GitHub">
+                        <svg viewBox="0 0 24 24" fill="none">
+                            <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </a>
+                    <a href="https://linkedin.com/in/dhruv-kumar-35b50b273" target="_blank" class="social-link" title="LinkedIn">
+                        <svg viewBox="0 0 24 24" fill="none">
+                            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" stroke="currentColor" stroke-width="2"/>
+                            <rect x="2" y="9" width="4" height="12" stroke="currentColor" stroke-width="2"/>
+                            <circle cx="4" cy="4" r="2" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </a>
+                    <a href="https://x.com/dhruvchanwariy2" target="_blank" class="social-link" title="Twitter">
+                        <svg viewBox="0 0 24 24" fill="none">
+                            <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
