@@ -4,20 +4,74 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dhruv Kumar - Full Stack Web Developer</title>
-    <meta name="description" content="Full Stack Developer specializing in modern web technologies and 3D experiences">
+    <meta name="description" content="Dhruv Kumar - Full Stack Developer specializing in React, Next.js, and modern web development. Building scalable, performance-optimized web applications.">
+    <meta name="keywords" content="Full Stack Developer, React Developer, Next.js, JavaScript, Web Development, Frontend, Backend, Portfolio">
+    <meta name="author" content="Dhruv Kumar">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Dhruv Kumar - Full Stack Web Developer">
+    <meta property="og:description" content="Full Stack Developer specializing in React, Next.js, and modern web development. Building scalable, performance-optimized web applications.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://dhruvkumar.dev">
+    <meta property="og:image" content="https://ui-avatars.com/api/?name=Dhruv+Kumar&size=400&background=6366f1&color=ffffff&font-size=0.4">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:creator" content="@dhruvchanwariy2">
+    <meta name="twitter:title" content="Dhruv Kumar - Full Stack Web Developer">
+    <meta name="twitter:description" content="Full Stack Developer specializing in React, Next.js, and modern web development.">
+    <meta name="twitter:image" content="https://ui-avatars.com/api/?name=Dhruv+Kumar&size=400&background=6366f1&color=ffffff&font-size=0.4">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://dhruvkumar.dev">
     
     <!-- Preload critical resources -->
     <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;600&display=swap" as="style">
-    <link rel="preload" href="styles.css" as="style">
+    <link rel="preload" href="styles-optimized.css" as="style">
     
     <!-- Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;600&display=swap" rel="stylesheet">
     
     <!-- Styles -->
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles-optimized.css">
     
     <!-- Favicon -->
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>">
+    
+    <!-- Structured Data for SEO -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Dhruv Kumar",
+        "jobTitle": "Full Stack Web Developer",
+        "description": "Full Stack Developer specializing in React, Next.js, and modern web development",
+        "url": "https://dhruvkumar.dev",
+        "email": "chanwariyadhruv2306@gmail.com",
+        "telephone": "+91-7424971431",
+        "address": {
+            "@type": "PostalAddress",
+            "addressCountry": "India"
+        },
+        "sameAs": [
+            "https://github.com/Workk001",
+            "https://linkedin.com/in/dhruv-kumar-35b50b273",
+            "https://x.com/dhruvchanwariy2"
+        ],
+        "knowsAbout": [
+            "React.js",
+            "Next.js",
+            "JavaScript",
+            "TypeScript",
+            "Node.js",
+            "Full Stack Development",
+            "Web Development",
+            "Frontend Development",
+            "Backend Development"
+        ]
+    }
+    </script>
 </head>
 <body>
     <!-- Simple Background Elements (Performance Optimized) -->
@@ -87,16 +141,6 @@
         <div class="floating-shape shape-5"></div>
     </div>
 
-    <!-- Performance Indicator (144fps) -->
-    <div class="performance-indicator" id="performance-indicator">
-        <div class="fps-counter">
-            <span class="fps-label">FPS:</span>
-            <span class="fps-value" id="fps-value">144</span>
-        </div>
-        <div class="performance-bar">
-            <div class="performance-fill" id="performance-fill"></div>
-        </div>
-    </div>
 
     <!-- Navigation -->
     <nav class="navbar" id="navbar">
@@ -132,6 +176,12 @@
                 <div class="nav-link-container">
                     <a href="#projects" class="nav-link" data-section="projects">
                         <span class="nav-text">Projects</span>
+                        <div class="nav-indicator"></div>
+                    </a>
+                </div>
+                <div class="nav-link-container">
+                    <a href="#blog" class="nav-link" data-section="blog">
+                        <span class="nav-text">Blog</span>
                         <div class="nav-indicator"></div>
                     </a>
                 </div>
@@ -172,7 +222,7 @@
                         </h1>
                         
                         <p class="hero-description">
-                            I build next-generation web experiences that merge technology, 3D storytelling, and creative design — pushing the limits with React, Next.js, and Three.js.
+                            I create modern, scalable web applications with clean code and exceptional user experiences. Specializing in React, Next.js, and full-stack development with a focus on performance and accessibility.
                         </p>
                         
                         <div class="hero-actions">
@@ -187,6 +237,14 @@
                                 <svg class="btn-icon" viewBox="0 0 24 24" fill="none">
                                     <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke="currentColor" stroke-width="2"/>
                                     <polyline points="22,6 12,13 2,6" stroke="currentColor" stroke-width="2"/>
+                                </svg>
+                            </a>
+                            <a href="mailto:chanwariyadhruv2306@gmail.com?subject=Resume%20Request&body=Hello%20Dhruv,%0A%0AI%20would%20like%20to%20request%20a%20copy%20of%20your%20resume.%0A%0AThank%20you!" class="btn btn-secondary">
+                                <span>Download Resume</span>
+                                <svg class="btn-icon" viewBox="0 0 24 24" fill="none">
+                                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" stroke="currentColor" stroke-width="2"/>
+                                    <polyline points="7,10 12,15 17,10" stroke="currentColor" stroke-width="2"/>
+                                    <line x1="12" y1="15" x2="12" y2="3" stroke="currentColor" stroke-width="2"/>
                                 </svg>
                             </a>
                         </div>
@@ -246,15 +304,20 @@
                 <div class="about-content">
                     <div class="about-text">
                         <div class="about-card">
-                            <h3>My Story</h3>
+                            <h3>My Journey</h3>
                             <p>
-                                I'm a passionate Full Stack Developer with expertise in modern web technologies. 
-                                I love creating interactive and engaging user experiences that make a difference.
+                                I'm a passionate Full Stack Developer who transforms ideas into robust, scalable web applications. 
+                                My journey began with curiosity about how websites work, leading me to master modern development practices and cutting-edge technologies.
                             </p>
                             <p>
-                                With 1+ years of experience in frontend and backend development, I bring ideas to life 
-                                through clean code and innovative solutions. I specialize in React, Next.js, Three.js, 
-                                and creating immersive 3D web experiences.
+                                With hands-on experience building real-world applications, I focus on writing clean, maintainable code 
+                                and creating exceptional user experiences. I believe in continuous learning and staying updated with 
+                                the latest industry trends and best practices.
+                            </p>
+                            <p>
+                                My approach combines technical expertise with creative problem-solving, ensuring every project 
+                                delivers both functionality and aesthetic appeal. I'm particularly passionate about performance 
+                                optimization, accessibility, and creating inclusive digital experiences.
                             </p>
                         </div>
                         
@@ -263,16 +326,27 @@
                                 <div class="timeline-dot"></div>
                                 <div class="timeline-content">
                                     <h4>Full Stack Developer</h4>
-                                    <p class="timeline-company">Freelance</p>
+                                    <p class="timeline-company">Freelance & Personal Projects</p>
                                     <p class="timeline-date">2023 - Present</p>
+                                    <p style="color: var(--text-secondary); font-size: var(--text-sm); margin-top: 0.5rem;">Building scalable web applications, e-commerce platforms, and business websites using React, Next.js, and modern backend technologies.</p>
                                 </div>
                             </div>
                             <div class="timeline-item">
                                 <div class="timeline-dot"></div>
                                 <div class="timeline-content">
-                                    <h4>Web Development</h4>
-                                    <p class="timeline-company">Self-Taught</p>
+                                    <h4>Frontend Specialist</h4>
+                                    <p class="timeline-company">Intensive Learning & Projects</p>
                                     <p class="timeline-date">2022 - 2023</p>
+                                    <p style="color: var(--text-secondary); font-size: var(--text-sm); margin-top: 0.5rem;">Mastered React ecosystem, responsive design, and modern JavaScript. Built multiple projects to solidify understanding of web development fundamentals.</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-content">
+                                    <h4>Programming Foundation</h4>
+                                    <p class="timeline-company">Self-Directed Learning</p>
+                                    <p class="timeline-date">2021 - 2022</p>
+                                    <p style="color: var(--text-secondary); font-size: var(--text-sm); margin-top: 0.5rem;">Started with HTML, CSS, and JavaScript. Built solid foundation in programming concepts, algorithms, and web technologies.</p>
                                 </div>
                             </div>
                         </div>
@@ -281,20 +355,20 @@
                     <div class="about-stats">
                         <div class="stats-grid">
                             <div class="stat-card">
-                                <div class="stat-number">1+</div>
-                                <div class="stat-label">Years Experience</div>
+                                <div class="stat-number">2+</div>
+                                <div class="stat-label">Years Learning</div>
                             </div>
                             <div class="stat-card">
-                                <div class="stat-number">10+</div>
-                                <div class="stat-label">Projects Completed</div>
+                                <div class="stat-number">15+</div>
+                                <div class="stat-label">Projects Built</div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-number">8+</div>
+                                <div class="stat-label">Technologies</div>
                             </div>
                             <div class="stat-card">
                                 <div class="stat-number">100%</div>
-                                <div class="stat-label">Client Satisfaction</div>
-                            </div>
-                            <div class="stat-card">
-                                <div class="stat-number">24/7</div>
-                                <div class="stat-label">Available</div>
+                                <div class="stat-label">Commitment</div>
                             </div>
                         </div>
                     </div>
@@ -313,56 +387,56 @@
                 <div class="skills-content">
                     <div class="skills-categories">
                         <div class="skill-category">
-                            <h3>Frontend</h3>
+                            <h3>Frontend Development</h3>
                             <div class="skill-items">
-                                <div class="skill-item" data-skill="react" data-level="95">
+                                <div class="skill-item" data-skill="react" data-level="90">
                                     <div class="skill-icon">⚛️</div>
                                     <span class="skill-name">React.js</span>
-                                    <div class="skill-level-3d">
-                                        <div class="level-bar-3d">
-                                            <div class="level-fill-3d" data-width="95%"></div>
-                                        </div>
-                                        <span class="level-percentage">95%</span>
-                                    </div>
-                                </div>
-                                <div class="skill-item" data-skill="nextjs" data-level="90">
-                                    <div class="skill-icon">▲</div>
-                                    <span class="skill-name">Next.js</span>
-                                    <div class="skill-level-3d">
-                                        <div class="level-bar-3d">
-                                            <div class="level-fill-3d" data-width="90%"></div>
+                                    <div class="skill-level">
+                                        <div class="level-bar">
+                                            <div class="level-fill"></div>
                                         </div>
                                         <span class="level-percentage">90%</span>
                                     </div>
                                 </div>
-                                <div class="skill-item" data-skill="tailwind" data-level="92">
-                                    <div class="skill-icon">🎨</div>
-                                    <span class="skill-name">Tailwind CSS</span>
-                                    <div class="skill-level-3d">
-                                        <div class="level-bar-3d">
-                                            <div class="level-fill-3d" data-width="92%"></div>
+                                <div class="skill-item" data-skill="nextjs" data-level="85">
+                                    <div class="skill-icon">▲</div>
+                                    <span class="skill-name">Next.js</span>
+                                    <div class="skill-level">
+                                        <div class="level-bar">
+                                            <div class="level-fill"></div>
                                         </div>
-                                        <span class="level-percentage">92%</span>
+                                        <span class="level-percentage">85%</span>
                                     </div>
                                 </div>
-                                <div class="skill-item" data-skill="framer" data-level="88">
-                                    <div class="skill-icon">✨</div>
-                                    <span class="skill-name">Framer Motion</span>
-                                    <div class="skill-level-3d">
-                                        <div class="level-bar-3d">
-                                            <div class="level-fill-3d" data-width="88%"></div>
+                                <div class="skill-item" data-skill="javascript" data-level="88">
+                                    <div class="skill-icon">⚡</div>
+                                    <span class="skill-name">JavaScript</span>
+                                    <div class="skill-level">
+                                        <div class="level-bar">
+                                            <div class="level-fill"></div>
                                         </div>
                                         <span class="level-percentage">88%</span>
                                     </div>
                                 </div>
-                                <div class="skill-item" data-skill="shadcn" data-level="85">
-                                    <div class="skill-icon">🧩</div>
-                                    <span class="skill-name">shadcn/ui</span>
-                                    <div class="skill-level-3d">
-                                        <div class="level-bar-3d">
-                                            <div class="level-fill-3d" data-width="85%"></div>
+                                <div class="skill-item" data-skill="tailwind" data-level="85">
+                                    <div class="skill-icon">🎨</div>
+                                    <span class="skill-name">Tailwind CSS</span>
+                                    <div class="skill-level">
+                                        <div class="level-bar">
+                                            <div class="level-fill"></div>
                                         </div>
                                         <span class="level-percentage">85%</span>
+                                    </div>
+                                </div>
+                                <div class="skill-item" data-skill="typescript" data-level="80">
+                                    <div class="skill-icon">📘</div>
+                                    <span class="skill-name">TypeScript</span>
+                                    <div class="skill-level">
+                                        <div class="level-bar">
+                                            <div class="level-fill"></div>
+                                        </div>
+                                        <span class="level-percentage">80%</span>
                                     </div>
                                 </div>
                             </div>
@@ -371,110 +445,110 @@
                         <div class="skill-category">
                             <h3>Backend & Database</h3>
                             <div class="skill-items">
-                                <div class="skill-item" data-skill="nodejs" data-level="90">
+                                <div class="skill-item" data-skill="nodejs" data-level="85">
                                     <div class="skill-icon">🟢</div>
                                     <span class="skill-name">Node.js</span>
-                                    <div class="skill-level-3d">
-                                        <div class="level-bar-3d">
-                                            <div class="level-fill-3d" data-width="90%"></div>
-                                        </div>
-                                        <span class="level-percentage">90%</span>
-                                    </div>
-                                </div>
-                                <div class="skill-item" data-skill="supabase" data-level="88">
-                                    <div class="skill-icon">⚡</div>
-                                    <span class="skill-name">Supabase</span>
-                                    <div class="skill-level-3d">
-                                        <div class="level-bar-3d">
-                                            <div class="level-fill-3d" data-width="88%"></div>
-                                        </div>
-                                        <span class="level-percentage">88%</span>
-                                    </div>
-                                </div>
-                                <div class="skill-item" data-skill="nextauth" data-level="85">
-                                    <div class="skill-icon">🔐</div>
-                                    <span class="skill-name">NextAuth.js</span>
-                                    <div class="skill-level-3d">
-                                        <div class="level-bar-3d">
-                                            <div class="level-fill-3d" data-width="85%"></div>
+                                    <div class="skill-level">
+                                        <div class="level-bar">
+                                            <div class="level-fill"></div>
                                         </div>
                                         <span class="level-percentage">85%</span>
                                     </div>
                                 </div>
-                                <div class="skill-item" data-skill="postgresql" data-level="92">
-                                    <div class="skill-icon">🐘</div>
-                                    <span class="skill-name">PostgreSQL</span>
-                                    <div class="skill-level-3d">
-                                        <div class="level-bar-3d">
-                                            <div class="level-fill-3d" data-width="92%"></div>
+                                <div class="skill-item" data-skill="supabase" data-level="80">
+                                    <div class="skill-icon">⚡</div>
+                                    <span class="skill-name">Supabase</span>
+                                    <div class="skill-level">
+                                        <div class="level-bar">
+                                            <div class="level-fill"></div>
                                         </div>
-                                        <span class="level-percentage">92%</span>
+                                        <span class="level-percentage">80%</span>
                                     </div>
                                 </div>
-                                <div class="skill-item" data-skill="mongodb" data-level="60">
+                                <div class="skill-item" data-skill="postgresql" data-level="75">
+                                    <div class="skill-icon">🐘</div>
+                                    <span class="skill-name">PostgreSQL</span>
+                                    <div class="skill-level">
+                                        <div class="level-bar">
+                                            <div class="level-fill"></div>
+                                        </div>
+                                        <span class="level-percentage">75%</span>
+                                    </div>
+                                </div>
+                                <div class="skill-item" data-skill="mongodb" data-level="70">
                                     <div class="skill-icon">🍃</div>
                                     <span class="skill-name">MongoDB</span>
-                                    <div class="skill-level-3d">
-                                        <div class="level-bar-3d">
-                                            <div class="level-fill-3d" data-width="60%"></div>
+                                    <div class="skill-level">
+                                        <div class="level-bar">
+                                            <div class="level-fill"></div>
                                         </div>
-                                        <span class="level-percentage">60%</span>
+                                        <span class="level-percentage">70%</span>
+                                    </div>
+                                </div>
+                                <div class="skill-item" data-skill="prisma" data-level="75">
+                                    <div class="skill-icon">🔶</div>
+                                    <span class="skill-name">Prisma ORM</span>
+                                    <div class="skill-level">
+                                        <div class="level-bar">
+                                            <div class="level-fill"></div>
+                                        </div>
+                                        <span class="level-percentage">75%</span>
                                     </div>
                                 </div>
                             </div>
                         </div>
                         
                         <div class="skill-category">
-                            <h3>3D & Specialized</h3>
+                            <h3>Tools & Technologies</h3>
                             <div class="skill-items">
-                                <div class="skill-item" data-skill="threejs" data-level="88">
-                                    <div class="skill-icon">🎮</div>
-                                    <span class="skill-name">Three.js</span>
-                                    <div class="skill-level-3d">
-                                        <div class="level-bar-3d">
-                                            <div class="level-fill-3d" data-width="88%"></div>
+                                <div class="skill-item" data-skill="git" data-level="85">
+                                    <div class="skill-icon">📚</div>
+                                    <span class="skill-name">Git & GitHub</span>
+                                    <div class="skill-level">
+                                        <div class="level-bar">
+                                            <div class="level-fill"></div>
                                         </div>
-                                        <span class="level-percentage">88%</span>
+                                        <span class="level-percentage">85%</span>
                                     </div>
                                 </div>
-                                <div class="skill-item" data-skill="javascript" data-level="95">
-                                    <div class="skill-icon">⚡</div>
-                                    <span class="skill-name">JavaScript</span>
-                                    <div class="skill-level-3d">
-                                        <div class="level-bar-3d">
-                                            <div class="level-fill-3d" data-width="95%"></div>
+                                <div class="skill-item" data-skill="vscode" data-level="90">
+                                    <div class="skill-icon">💻</div>
+                                    <span class="skill-name">VS Code</span>
+                                    <div class="skill-level">
+                                        <div class="level-bar">
+                                            <div class="level-fill"></div>
                                         </div>
-                                        <span class="level-percentage">95%</span>
+                                        <span class="level-percentage">90%</span>
                                     </div>
                                 </div>
-                                <div class="skill-item" data-skill="python" data-level="50">
-                                    <div class="skill-icon">🐍</div>
-                                    <span class="skill-name">Python</span>
-                                    <div class="skill-level-3d">
-                                        <div class="level-bar-3d">
-                                            <div class="level-fill-3d" data-width="50%"></div>
+                                <div class="skill-item" data-skill="vercel" data-level="80">
+                                    <div class="skill-icon">▲</div>
+                                    <span class="skill-name">Vercel</span>
+                                    <div class="skill-level">
+                                        <div class="level-bar">
+                                            <div class="level-fill"></div>
                                         </div>
-                                        <span class="level-percentage">50%</span>
+                                        <span class="level-percentage">80%</span>
                                     </div>
                                 </div>
-                                <div class="skill-item" data-skill="ai" data-level="75">
-                                    <div class="skill-icon">🤖</div>
-                                    <span class="skill-name">Generative AI</span>
-                                    <div class="skill-level-3d">
-                                        <div class="level-bar-3d">
-                                            <div class="level-fill-3d" data-width="75%"></div>
-                                        </div>
-                                        <span class="level-percentage">75%</span>
-                                    </div>
-                                </div>
-                                <div class="skill-item" data-skill="integration" data-level="70">
-                                    <div class="skill-icon">⚙️</div>
-                                    <span class="skill-name">Web Integration</span>
-                                    <div class="skill-level-3d">
-                                        <div class="level-bar-3d">
-                                            <div class="level-fill-3d" data-width="70%"></div>
+                                <div class="skill-item" data-skill="figma" data-level="70">
+                                    <div class="skill-icon">🎨</div>
+                                    <span class="skill-name">Figma</span>
+                                    <div class="skill-level">
+                                        <div class="level-bar">
+                                            <div class="level-fill"></div>
                                         </div>
                                         <span class="level-percentage">70%</span>
+                                    </div>
+                                </div>
+                                <div class="skill-item" data-skill="responsive" data-level="88">
+                                    <div class="skill-icon">📱</div>
+                                    <span class="skill-name">Responsive Design</span>
+                                    <div class="skill-level">
+                                        <div class="level-bar">
+                                            <div class="level-fill"></div>
+                                        </div>
+                                        <span class="level-percentage">88%</span>
                                     </div>
                                 </div>
                             </div>
@@ -542,14 +616,18 @@
                             </div>
                         </div>
                         <div class="project-content">
-                            <h3 class="project-title">Rajasthan Meat Shop</h3>
+                            <h3 class="project-title">Rajasthan Meat Shop - E-commerce Platform</h3>
                             <p class="project-description">
-                                E-commerce website for meat shop with product catalog, online ordering system, and customer management. Features modern UI/UX with seamless shopping experience.
+                                Full-stack e-commerce solution with product catalog, shopping cart, order management, and payment integration. 
+                                Built with React and Next.js for optimal performance, featuring real-time inventory updates, user authentication, 
+                                and responsive design for seamless shopping across all devices.
                             </p>
                             <div class="project-tech">
                                 <span class="tech-tag">React</span>
                                 <span class="tech-tag">Next.js</span>
                                 <span class="tech-tag">Supabase</span>
+                                <span class="tech-tag">Stripe</span>
+                                <span class="tech-tag">Tailwind CSS</span>
                             </div>
                         </div>
                     </div>
@@ -557,33 +635,115 @@
                     <div class="project-card">
                         <div class="project-image">
                             <div class="project-placeholder">
-                                <span class="project-icon">🎮</span>
+                                <span class="project-icon">📊</span>
                             </div>
                             <div class="project-overlay">
                                 <div class="project-links">
-                                    <a href="#" class="project-link">
+                                    <a href="https://github.com/Workk001" target="_blank" class="project-link">
                                         <svg viewBox="0 0 24 24" fill="none">
-                                            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" stroke="currentColor" stroke-width="2"/>
-                                            <polyline points="15,3 21,3 21,9" stroke="currentColor" stroke-width="2"/>
-                                            <line x1="10" y1="14" x2="21" y2="3" stroke="currentColor" stroke-width="2"/>
+                                            <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" stroke="currentColor" stroke-width="2"/>
                                         </svg>
                                     </a>
                                 </div>
                             </div>
                         </div>
                         <div class="project-content">
-                            <h3 class="project-title">3D Interactive Portfolio</h3>
+                            <h3 class="project-title">Task Management Dashboard</h3>
                             <p class="project-description">
-                                Immersive 3D portfolio built with Three.js featuring interactive 3D models, particle systems, smooth animations, and modern dark theme with glassmorphism effects.
+                                A comprehensive project management tool built with React and TypeScript. Features include task creation, 
+                                progress tracking, team collaboration, drag-and-drop functionality, and real-time updates. 
+                                Integrated with modern UI components and state management for optimal user experience.
                             </p>
                             <div class="project-tech">
-                                <span class="tech-tag">Three.js</span>
-                                <span class="tech-tag">WebGL</span>
-                                <span class="tech-tag">JavaScript</span>
-                                <span class="tech-tag">CSS3</span>
+                                <span class="tech-tag">React</span>
+                                <span class="tech-tag">TypeScript</span>
+                                <span class="tech-tag">Zustand</span>
+                                <span class="tech-tag">Tailwind CSS</span>
+                                <span class="tech-tag">Framer Motion</span>
                             </div>
                         </div>
                     </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog Section -->
+        <section id="blog" class="blog section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Latest Articles</h2>
+                    <p class="section-subtitle">Sharing knowledge and insights from my development journey</p>
+                </div>
+                
+                <div class="blog-grid">
+                    <article class="blog-card">
+                        <div class="blog-image">
+                            <div class="blog-placeholder">
+                                <span class="blog-icon">⚛️</span>
+                            </div>
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span class="blog-date">Dec 2024</span>
+                                <span class="blog-category">React</span>
+                            </div>
+                            <h3 class="blog-title">Building Scalable React Applications</h3>
+                            <p class="blog-excerpt">
+                                Best practices for structuring React applications, managing state effectively, and optimizing performance for production environments.
+                            </p>
+                            <div class="blog-tags">
+                                <span class="tag">React</span>
+                                <span class="tag">Performance</span>
+                                <span class="tag">Architecture</span>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <article class="blog-card">
+                        <div class="blog-image">
+                            <div class="blog-placeholder">
+                                <span class="blog-icon">🚀</span>
+                            </div>
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span class="blog-date">Nov 2024</span>
+                                <span class="blog-category">Next.js</span>
+                            </div>
+                            <h3 class="blog-title">Next.js 14 Features & Performance</h3>
+                            <p class="blog-excerpt">
+                                Exploring the latest Next.js features including App Router, Server Components, and how they improve developer experience and application performance.
+                            </p>
+                            <div class="blog-tags">
+                                <span class="tag">Next.js</span>
+                                <span class="tag">Server Components</span>
+                                <span class="tag">SSR</span>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <article class="blog-card">
+                        <div class="blog-image">
+                            <div class="blog-placeholder">
+                                <span class="blog-icon">🎨</span>
+                            </div>
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span class="blog-date">Oct 2024</span>
+                                <span class="blog-category">CSS</span>
+                            </div>
+                            <h3 class="blog-title">Modern CSS Techniques for 2024</h3>
+                            <p class="blog-excerpt">
+                                A comprehensive guide to modern CSS features including Container Queries, CSS Grid, and advanced animations that enhance user experience.
+                            </p>
+                            <div class="blog-tags">
+                                <span class="tag">CSS</span>
+                                <span class="tag">UI/UX</span>
+                                <span class="tag">Responsive</span>
+                            </div>
+                        </div>
+                    </article>
                 </div>
             </div>
         </section>
@@ -774,6 +934,6 @@
     </footer>
 
     <!-- Scripts -->
-    <script src="script.js"></script>
+    <script src="script-optimized.js"></script>
 </body>
 </html>
